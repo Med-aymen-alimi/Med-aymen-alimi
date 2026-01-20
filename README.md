@@ -91,7 +91,6 @@ My projects emphasize **engineering quality**, **clear problem framing**, and **
 
 ## 📫 Connect With Me
 
-- 🐙 [GitHub](https://github.com/Med-aymen-alimi)  
 - 💼 [LinkedIn](https://linkedin.com/in/med-aymen-alimi)  
 - 📧 [Email](mailto:MedAymenAlimi@outlook.com)
 
